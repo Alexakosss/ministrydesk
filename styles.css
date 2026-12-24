@@ -15,7 +15,7 @@
   --green-soft: #E2F5ED;
   --radius: 22px;
   --font-body: "Inter", "Noto Sans Armenian", "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
-  --font-display: "Playfair Display", "Noto Serif Armenian", Georgia, "Times New Roman", serif;
+  --font-display: "Playfair Display", Georgia, "Times New Roman", serif;
   --shadow-sm: 0 1px 2px rgba(11, 27, 48, .05), 0 10px 30px -18px rgba(11, 27, 48, .25);
   --shadow-md: 0 2px 4px rgba(11, 27, 48, .04), 0 24px 50px -24px rgba(11, 27, 48, .35);
   --shadow-lg: 0 8px 16px rgba(3, 10, 22, .25), 0 40px 80px -30px rgba(3, 10, 22, .6);
@@ -144,35 +144,6 @@ section[id], #android { scroll-margin-top: 92px; }
   display: flex;
   align-items: center;
   gap: 12px;
-}
-
-.lang-switch {
-  display: inline-flex;
-  padding: 3px;
-  border-radius: 999px;
-  border: 1px solid rgba(157, 187, 230, .28);
-  background: rgba(157, 187, 230, .08);
-}
-.lang-btn {
-  appearance: none;
-  border: 0;
-  background: transparent;
-  color: rgba(223, 234, 250, .76);
-  font-family: inherit;
-  font-size: 12px;
-  font-weight: 700;
-  letter-spacing: .05em;
-  padding: 6px 11px;
-  border-radius: 999px;
-  cursor: pointer;
-  line-height: 1;
-  transition: background var(--ease), color var(--ease);
-}
-.lang-btn:hover { color: #fff; }
-.lang-btn[aria-pressed="true"] {
-  background: linear-gradient(180deg, #F7FAFF, #D3E1F5);
-  color: var(--ink);
-  box-shadow: 0 4px 10px -4px rgba(0, 0, 0, .5);
 }
 
 /* ---------- Buttons ---------- */
@@ -1013,33 +984,6 @@ section[id], #android { scroll-margin-top: 92px; }
   color: #7F95B2;
 }
 
-/* ---------- Armenian typography ---------- */
-
-html[lang="hy"] body { line-height: 1.72; }
-html[lang="hy"] .hero h1 {
-  font-size: clamp(2.15rem, 4.1vw, 3.45rem);
-  line-height: 1.15;
-  letter-spacing: 0;
-}
-html[lang="hy"] .hero h1 em {
-  font-style: normal;
-  margin-top: 2px;
-}
-html[lang="hy"] .section-head h2 {
-  line-height: 1.24;
-  letter-spacing: 0;
-}
-html[lang="hy"] .eyebrow { letter-spacing: .08em; }
-html[lang="hy"] .eyebrow-dark { letter-spacing: .01em; font-size: 13.5px; }
-html[lang="hy"] .app-card-kicker { letter-spacing: .05em; }
-html[lang="hy"] .mini-table th { letter-spacing: .03em; font-size: 11px; }
-html[lang="hy"] .float-label { letter-spacing: .04em; }
-html[lang="hy"] .feature h3,
-html[lang="hy"] .step h3,
-html[lang="hy"] .platform-card h3,
-html[lang="hy"] .band-languages h3 { line-height: 1.4; }
-html[lang="hy"] .brand-word { letter-spacing: 0; }
-
 /* ---------- Responsive ---------- */
 
 @media (max-width: 1180px) {
@@ -1091,8 +1035,7 @@ html[lang="hy"] .brand-word { letter-spacing: 0; }
   .mini-table th:not(:first-child),
   .mini-table td:not(:first-child) { padding-left: 14px; }
   .mini-table td { padding: 9px 0; }
-  .avatar { width: 24px; height: 24px; margin-right: 6px; font-size: 9.5px; }
-  html[lang="hy"] .mini-table th { font-size: 10px; letter-spacing: 0; }
+  .avatar { width: 24px; height: 24px; margin-right: 6px; font-size: 10px; }
   .float-attendance { left: 2px; bottom: -18px; }
   .float-sync { top: -22px; right: 2px; }
   .section { padding: 68px 0; }
@@ -1119,5 +1062,4 @@ html[lang="hy"] .brand-word { letter-spacing: 0; }
 
 @media (max-width: 370px) {
   .brand-word { font-size: 17px; }
-  .lang-btn { padding: 6px 9px; }
 }
